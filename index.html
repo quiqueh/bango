@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BANGO One — Live louder</title>
+    <meta name="description" content="BANGO One. Forged steel, bio-leather and 50 mm beryllium drivers. Wireless over-ear headphones built to be rebuilt." />
+    <meta name="theme-color" content="#d9dadb" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="./media/hero/o.avif" type="image/avif" />
+    <script type="module" crossorigin src="./assets/index-BrigXemy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-FXH-C1nB.css">
+  </head>
+  <body>
+    <a class="skip" href="#preorder">Skip to pre-order</a>
+
+    <header class="nav">
+      <a class="nav__logo" href="#top" aria-label="BANGO, back to top">BANGO</a>
+      <a class="nav__cta" href="#preorder">Pre-order</a>
+    </header>
+
+    <main id="top">
+      <!-- Act 1: hero still → camera pushes into the ear cup → fade to black -->
+      <section class="film film--pushin" id="film-pushin" aria-label="BANGO One">
+        <div class="stage stage--light">
+          <canvas class="stage__canvas" id="pushin-canvas" role="img"
+            aria-label="BANGO One headphones in front of the BANGO wordmark. The camera moves in to a close-up of the ear cup and steel yoke."></canvas>
+
+          <div class="stills" id="stills" aria-hidden="true">
+            <picture data-finish="o" class="is-active"><source srcset="media/hero/o.avif" type="image/avif" /><img src="./media/hero/o.jpg" alt="" width="1536" height="1024" fetchpriority="high" /></picture>
+            <picture data-finish="b"><source srcset="media/hero/b.avif" type="image/avif" /><img src="./media/hero/b.jpg" alt="" width="1536" height="1024" loading="lazy" /></picture>
+            <picture data-finish="w"><source srcset="media/hero/w.avif" type="image/avif" /><img src="./media/hero/w.jpg" alt="" width="1536" height="1024" loading="lazy" /></picture>
+            <picture data-finish="c"><source srcset="media/hero/c.avif" type="image/avif" /><img src="./media/hero/c.jpg" alt="" width="1536" height="1024" loading="lazy" /></picture>
+          </div>
+
+          <h1 class="sr-only">BANGO One. Live louder.</h1>
+
+          <div class="hero-ui" id="hero-ui">
+            <div class="finish" role="radiogroup" aria-label="Finish" data-finish-group>
+              <span class="finish__thumb" aria-hidden="true"></span>
+              <button type="button" role="radio" data-finish="o" aria-label="Original" title="Original">O</button>
+              <button type="button" role="radio" data-finish="b" aria-label="Black" title="Black">B</button>
+              <button type="button" role="radio" data-finish="w" aria-label="White" title="White">W</button>
+              <button type="button" role="radio" data-finish="c" aria-label="Colors" title="Colors">C</button>
+            </div>
+            <p class="finish-name" data-finish-name aria-live="polite">Original</p>
+
+            <p class="hero-ui__model">BANGO One<span>Wireless over-ear</span></p>
+            <p class="hero-ui__scroll" aria-hidden="true"><span>Scroll</span></p>
+          </div>
+
+          <p class="statement statement--pushin" id="pushin-statement">
+            Every detail<br />earns its<br />place.
+          </p>
+
+          <div class="stage__fade" id="pushin-fade" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Act 2: the pair comes apart, part by part, then rebuilds -->
+      <section class="film film--explode" id="film-explode" aria-labelledby="explode-title">
+        <div class="stage stage--dark">
+          <canvas class="stage__canvas" id="explode-canvas" role="img"
+            aria-label="Exploded view: the headphones separate into headband, steel frame, cushions, drivers and housings, then reassemble."></canvas>
+
+          <h2 class="statement statement--intro" id="explode-title">Every piece,<br />on purpose.</h2>
+
+          <svg class="leader" id="leader" aria-hidden="true">
+            <line id="leader-line" x1="0" y1="0" x2="0" y2="0" />
+            <circle id="leader-halo" r="18" cx="-50" cy="-50" />
+            <circle id="leader-ring" r="9" cx="-50" cy="-50" />
+            <circle id="leader-dot" r="3" cx="-50" cy="-50" />
+          </svg>
+
+          <ol class="parts" id="parts">
+            <li class="part" data-part="headband">
+              <span class="part__index">01 / 06</span>
+              <h3 class="part__title">Hand-stitched headband</h3>
+              <p class="part__body">Full-grain bio-leather over a sprung steel band. Even pressure, no hot spots, hour after hour.</p>
+            </li>
+            <li class="part" data-part="frame">
+              <span class="part__index">02 / 06</span>
+              <h3 class="part__title">Forged steel frame</h3>
+              <p class="part__body">CNC-machined stainless yokes with a brushed finish. Strong enough to outlive the music you love now.</p>
+            </li>
+            <li class="part" data-part="cushions">
+              <span class="part__index">03 / 06</span>
+              <h3 class="part__title">Bio-leather cushions</h3>
+              <p class="part__body">Plant-based leather over slow-recovery memory foam. A full seal that stays soft, held on by magnets.</p>
+            </li>
+            <li class="part" data-part="drivers">
+              <span class="part__index">04 / 06</span>
+              <h3 class="part__title">50 mm beryllium drivers</h3>
+              <p class="part__body">Rigid, featherlight diaphragms tuned by ear in our studio. Detail at every volume, distortion at none.</p>
+            </li>
+            <li class="part" data-part="chamber">
+              <span class="part__index">05 / 06</span>
+              <h3 class="part__title">Sealed bass chamber</h3>
+              <p class="part__body">A tuned acoustic chamber behind each driver reaches down to 5 Hz. You feel the low end before you hear it.</p>
+            </li>
+            <li class="part" data-part="connector">
+              <span class="part__index">06 / 06</span>
+              <h3 class="part__title">Lossless, wired or not</h3>
+              <p class="part__body">24-bit/96 kHz over USB-C. 40 hours wireless with hybrid noise cancelling when you cut the cord.</p>
+            </li>
+          </ol>
+
+          <div class="statement statement--outro" id="explode-outro">
+            <h2>Built to be<br />rebuilt.</h2>
+            <p>Every part of BANGO One is replaceable, so the pair you buy is the last pair you buy.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 3: pre-order -->
+      <section class="preorder" id="preorder" aria-labelledby="preorder-title">
+        <div class="preorder__inner">
+          <h2 class="preorder__title" id="preorder-title">Live louder.</h2>
+
+          <div class="preorder__grid">
+            <figure class="preorder__figure">
+              <div class="preorder__photo" data-finish-photos>
+                <img data-finish="o" class="is-active" src="./media/hero/o.avif" alt="BANGO One in Original: cognac leather and polished steel" width="1536" height="1024" loading="lazy" />
+                <img data-finish="b" src="./media/hero/b.avif" alt="BANGO One in Black: black leather and blackened steel" width="1536" height="1024" loading="lazy" />
+                <img data-finish="w" src="./media/hero/w.avif" alt="BANGO One in White: white leather and bright steel" width="1536" height="1024" loading="lazy" />
+                <img data-finish="c" src="./media/hero/c.avif" alt="BANGO One in Colors: red, green, navy and yellow" width="1536" height="1024" loading="lazy" />
+                <canvas id="custom-canvas" role="img" aria-label="Your custom BANGO One"></canvas>
+              </div>
+            </figure>
+
+            <div class="preorder__buy">
+              <p class="preorder__name">BANGO One</p>
+              <p class="preorder__price"><span class="sr-only">Price: </span>$549</p>
+
+              <fieldset class="swatches">
+                <legend>Finish: <span data-finish-name>Original</span></legend>
+                <div class="swatches__row" role="radiogroup" aria-label="Finish" data-finish-group>
+                  <button type="button" role="radio" class="swatch swatch--o" data-finish="o" aria-label="Original"></button>
+                  <button type="button" role="radio" class="swatch swatch--b" data-finish="b" aria-label="Black"></button>
+                  <button type="button" role="radio" class="swatch swatch--w" data-finish="w" aria-label="White"></button>
+                  <button type="button" role="radio" class="swatch swatch--c" data-finish="c" aria-label="Colors"></button>
+                  <button type="button" role="radio" class="swatch swatch--custom" data-finish="custom" aria-label="Custom: build your own"></button>
+                </div>
+              </fieldset>
+
+              <div class="builder" id="builder" hidden>
+                <div class="builder__row" data-row="leather">
+                  <p class="builder__head"><span class="builder__label">Cushions</span><span class="builder__value"></span></p>
+                  <div class="chips"></div>
+                  <div class="seg"></div>
+                </div>
+                <div class="builder__row" data-row="pad">
+                  <p class="builder__head"><span class="builder__label">Headband</span><span class="builder__value"></span></p>
+                  <div class="chips"></div>
+                </div>
+                <div class="builder__row" data-row="cups">
+                  <p class="builder__head"><span class="builder__label">Ear cups</span><span class="builder__value"></span></p>
+                  <div class="chips"></div>
+                  <div class="seg"></div>
+                </div>
+                <div class="builder__row" data-row="frame">
+                  <p class="builder__head"><span class="builder__label">Frame</span><span class="builder__value"></span></p>
+                  <div class="chips"></div>
+                </div>
+                <p class="builder__name"><span>Your BANGO</span><span id="build-name"></span></p>
+                <p class="builder__share">
+                  <button type="button" class="link-button" id="build-share">Copy link to this build</button>
+                  <span id="build-share-note" aria-live="polite"></span>
+                </p>
+              </div>
+
+              <button type="button" class="button" id="preorder-button">Pre-order</button>
+              <p class="preorder__note" id="preorder-note" aria-live="polite">Ships spring 2027. Free returns for 60 days.</p>
+
+              <dl class="specs">
+                <div><dt>Drivers</dt><dd>50 mm beryllium</dd></div>
+                <div><dt>Battery</dt><dd>40 h, ANC on</dd></div>
+                <div><dt>Audio</dt><dd>24-bit/96 kHz USB-C</dd></div>
+                <div><dt>Weight</dt><dd>380 g</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p>BANGO is a concept brand. The product, its film and this site were made with AI.</p>
+          <p>© 2026 BANGO</p>
+        </footer>
+      </section>
+    </main>
+
+  </body>
+</html>
